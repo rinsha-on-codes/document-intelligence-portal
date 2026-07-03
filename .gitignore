@@ -1,0 +1,12 @@
+bin/
+obj/
+node_modules/
+dist/
+.vscode/
+*.user
+
+# Secrets - never commit
+appsettings.Development.json
+local.settings.json
+.env
+.vs/
