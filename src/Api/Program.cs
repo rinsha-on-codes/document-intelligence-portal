@@ -4,7 +4,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
 builder.Services.AddScoped<IBlobStorageService, BlobStorageService>();
-
+builder.Services.AddScoped<ICosmosDocumentService, CosmosDocumentService>();
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAngularDev", policy =>
